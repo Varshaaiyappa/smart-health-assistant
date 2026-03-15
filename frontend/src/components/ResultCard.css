@@ -1,0 +1,249 @@
+.result-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.5s ease-out;
+}
+
+.result-card.fade-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.result-card h2 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  color: #1a1a1a;
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+
+.result-main {
+  margin-bottom: 2rem;
+}
+
+.disease-section {
+  background: linear-gradient(135deg, #f0fdfa 0%, #ccfbf1 100%);
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid #99f6e4;
+}
+
+.disease-label {
+  font-size: 0.875rem;
+  color: #0f766e;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.5rem;
+}
+
+.disease-name {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0d9488;
+  margin-bottom: 1.5rem;
+  text-transform: capitalize;
+}
+
+.confidence-section {
+  margin-top: 1.5rem;
+}
+
+.confidence-label {
+  font-size: 0.875rem;
+  color: #0f766e;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.confidence-bar {
+  height: 12px;
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+.confidence-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #14b8a6 0%, #0d9488 100%);
+  border-radius: 6px;
+  transition: width 1s ease-out;
+}
+
+.confidence-value {
+  text-align: right;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #0d9488;
+}
+
+.recommendation-box {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background: white;
+  border-radius: 8px;
+  border-left: 4px solid #14b8a6;
+}
+
+.recommendation-icon {
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+.recommendation-text {
+  color: #374151;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.drugs-section {
+  margin-bottom: 2rem;
+}
+
+.drugs-section h3 {
+  color: #1a1a1a;
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.drug-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.drug-card {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem;
+  background: #f9fafb;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  transition: all 0.2s;
+}
+
+.drug-card:hover {
+  border-color: #14b8a6;
+  background: #f0fdfa;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(20, 184, 166, 0.15);
+}
+
+.drug-icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.drug-name {
+  color: #374151;
+  font-weight: 500;
+  font-size: 0.9375rem;
+}
+
+.no-drugs-message {
+  text-align: center;
+  padding: 2rem;
+  background: #fef3c7;
+  border-radius: 12px;
+  border: 2px solid #fde68a;
+}
+
+.consult-icon {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.no-drugs-message p {
+  color: #92400e;
+  font-weight: 600;
+  font-size: 1.125rem;
+  margin: 0;
+}
+
+.insights-section {
+  margin-top: 2rem;
+}
+
+.insights-section h3 {
+  color: #1a1a1a;
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.chart-container {
+  padding: 1.5rem;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.chart-note {
+  text-align: center;
+  color: #6b7280;
+  font-size: 0.8125rem;
+  margin-top: 1rem;
+  margin-bottom: 0;
+  font-style: italic;
+}
+
+.no-insights {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: #f9fafb;
+  border: 2px dashed #d1d5db;
+  border-radius: 12px;
+}
+
+.no-insights p {
+  color: #6b7280;
+  font-size: 0.9375rem;
+  margin: 0;
+  font-style: italic;
+}
+
+.custom-tooltip {
+  background: white;
+  padding: 0.75rem 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.tooltip-disease {
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0 0 0.25rem 0;
+  font-size: 0.875rem;
+}
+
+.tooltip-confidence {
+  color: #14b8a6;
+  margin: 0;
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .result-card {
+    padding: 1.5rem;
+  }
+
+  .disease-name {
+    font-size: 1.5rem;
+  }
+
+  .drug-grid {
+    grid-template-columns: 1fr;
+  }
+}
